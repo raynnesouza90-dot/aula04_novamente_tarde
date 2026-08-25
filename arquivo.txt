@@ -1,1 +1,15 @@
-"Estou aprendendo a utilizar o Git e GitHub para controlar as versäes dos meus algoritmos" 
+"RESUMO DAS ULTIMAS AULAS 
+Utilizar expressões aritméticas, relacionais e lógicas para codificação do algoritmo 
+Sistema operacional
+Plataforma GitHub, google keep
+Criar conta e repositório
+git init inserir a git
+git add inserir um arquivo na git
+git config -- global user. email configura email
+git config --global user.name: configurar nome
+git comit -m: serve para salvar as alterações feitas no projeto dentro do git
+git log: usado para ver a ultima pessoa que modificou o git 
+git branch -m main: mudar o modelo para outro 
+echo: salvar arquivo com texto
+git status: mostra os status do arquivo e os documentos que tem nele
+git push -u origin main: atualizar no GitHub
